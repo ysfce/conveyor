@@ -1,3 +1,4 @@
 [test]
-# Raises Bun's 5-second per-test default to a hang guard (see the preload).
+# Raises Bun's 5-second per-test default to a hang guard for a
+# single test file (see the preload).
 preload = ["./tests/support/test-timeout.ts"]
